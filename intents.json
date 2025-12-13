@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning", "good evening"],
+      "responses": ["Hi there!", "Hello! How can I help you today?", "Hey — what's up?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "take care"],
+      "responses": ["Goodbye!", "See you later!", "Take care!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thx"],
+      "responses": ["You're welcome!", "No problem!", "Happy to help!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "who are you", "your name"],
+      "responses": ["I'm a simple rule-based chatbot.", "You can call me Chatty."]
+    },
+    {
+      "tag": "capabilities",
+      "patterns": ["what can you do", "help", "what do you do"],
+      "responses": ["I can answer simple questions and respond to greetings. Try asking 'What can you do?'"]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["what are your hours", "opening hours", "when are you open"],
+      "responses": ["We're available 24/7 (virtually)."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["how can i contact you", "contact", "support email"],
+      "responses": ["You can reach out on GitHub or LinkedIn. (Replace with your real contact info)"]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": ["Sorry, I didn't understand that. Can you rephrase?", "I’m not sure about that — try asking something else."]
+    }
+  ]
+}
